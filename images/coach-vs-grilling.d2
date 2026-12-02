@@ -1,0 +1,27 @@
+direction: right
+grill: "grill-me：一次訪談" {
+  direction: down
+  a: "讀 codebase 與事實"
+  b: "一題一題問"
+  c: "附建議答案"
+  d: "交給執行或問卷"
+  a -> b
+  b -> c
+  c -> b: "還有分支" {style.stroke-dash: 1}
+  c -> d: "沒有分支"
+}
+coach: "coach：七步" {
+  direction: down
+  c1: "coach 訪談"
+  c2: "決策紀錄"
+  c3: "brief 一頁"
+  c4: "plan 切任務"
+  c5: "execute 一次一任務"
+  c6: "retro 三題"
+  c1 -> c2
+  c2 -> c3
+  c3 -> c4
+  c4 -> c5
+  c5 -> c6
+  c6 -> c1: "回饋" {style.stroke-dash: 1}
+}

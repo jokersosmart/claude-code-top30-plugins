@@ -1,0 +1,18 @@
+flowchart LR
+  subgraph G[grill-me 一次訪談]
+    direction TB
+    G1[讀 codebase 與事實] --> G2[一題一題問]
+    G2 --> G3[附建議答案]
+    G3 --> G4{還有分支?}
+    G4 -- 有 --> G2
+    G4 -- 沒有 --> G5[交給執行或問卷]
+  end
+  subgraph C[coach 七步]
+    direction TB
+    C1[coach 訪談] --> C2[決策紀錄]
+    C2 --> C3[brief 一頁]
+    C3 --> C4[plan 切任務]
+    C4 --> C5[execute 一次一任務]
+    C5 --> C6[retro 三題]
+    C6 -. 回饋 .-> C1
+  end

@@ -392,6 +392,7 @@ PDF 本身未收錄在本儲存庫（著作權屬 PressPlay），這裡只整理
 | 文件 | 內容 |
 | --- | --- |
 | [coach：盤問技能](https://github.com/jokersosmart/coach) | 可自用也可分享的追問技能，六條規則、開場三行、決策紀錄、停損條件 |
+| [coach 與 grill-me 對照](docs/coach-vs-grilling.md) | 規則、產物、觸發、適用情境的逐項比較，附流程圖 |
 | [用 76 個思考習慣讀 grill-me](docs/grilling-by-my-habits.md) | 十二個習慣的對照、六個缺口、三個張力、照習慣的三條改造 |
 | [用 76 個思考習慣讀 coach](docs/coach-by-my-habits.md) | 十六個習慣、七個缺口、三個張力、跟 grill-me 誰贏 |
 | [流程對照：自由發揮與 coach](docs/flow-comparison.md) | 把 37 個外掛整理用 coach 七步重走一遍，比較成本、留痕與範圍控制 |
