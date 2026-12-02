@@ -1,0 +1,41 @@
+# 今天提到的 37 個儲存庫清單
+# 格式：目錄名稱 <TAB> 你的 Fork <TAB> 上游原始專案
+# 目錄名稱一律用 Fork 的名稱，避免上游同名造成衝突（例如 vercel-labs/skills 與 anthropics/skills）
+#
+rea	jokersosmart/rea	morluto/rea
+grill_me_skills	jokersosmart/grill_me_skills	mattpocock/skills
+superpowers	jokersosmart/superpowers	obra/superpowers
+ecc	jokersosmart/ecc	affaan-m/ECC
+andrej-karpathy-skills	jokersosmart/andrej-karpathy-skills	multica-ai/andrej-karpathy-skills
+skills-1	jokersosmart/skills-1	anthropics/skills
+ponytail	jokersosmart/ponytail	DietrichGebert/ponytail
+agency-agents	jokersosmart/agency-agents	msitarzewski/agency-agents
+ui-ux-pro-max-skill	jokersosmart/ui-ux-pro-max-skill	nextlevelbuilder/ui-ux-pro-max-skill
+graphify	jokersosmart/graphify	Graphify-Labs/graphify
+gstack	jokersosmart/gstack	garrytan/gstack
+taste-skill	jokersosmart/taste-skill	Leonxlnx/taste-skill
+caveman	jokersosmart/caveman	JuliusBrussee/caveman
+agent-skills-1	jokersosmart/agent-skills-1	addyosmani/agent-skills
+claude-mem	jokersosmart/claude-mem	thedotmack/claude-mem
+impeccable	jokersosmart/impeccable	pbakaus/impeccable
+Agent-Reach	jokersosmart/Agent-Reach	Panniantong/Agent-Reach
+archify	jokersosmart/archify	tt-a1i/archify
+Understand-Anything	jokersosmart/Understand-Anything	Egonex-AI/Understand-Anything
+hyperframes	jokersosmart/hyperframes	heygen-com/hyperframes
+career-ops	jokersosmart/career-ops	career-ops-hq/career-ops
+OpenMontage	jokersosmart/OpenMontage	OpenMontageInc/OpenMontage
+ppt-master	jokersosmart/ppt-master	hugohe3/ppt-master
+headroom	jokersosmart/headroom	headroomlabs-ai/headroom
+last30days-skill	jokersosmart/last30days-skill	mvanhorn/last30days-skill
+diagram-design	jokersosmart/diagram-design	cathrynlavery/diagram-design
+humanizer	jokersosmart/humanizer	blader/humanizer
+marketingskills	jokersosmart/marketingskills	coreyhaines31/marketingskills
+i-have-adhd	jokersosmart/i-have-adhd	ayghri/i-have-adhd
+BMAD-METHOD	jokersosmart/BMAD-METHOD	bmad-code-org/BMAD-METHOD
+obsidian-skills	jokersosmart/obsidian-skills	obsidianmd/obsidian-skills
+agent-browser	jokersosmart/agent-browser	vercel-labs/agent-browser
+codebase-memory-mcp	jokersosmart/codebase-memory-mcp	DeusData/codebase-memory-mcp
+skills-2	jokersosmart/skills-2	vercel-labs/skills
+agent-skills-2	jokersosmart/agent-skills-2	vercel-labs/agent-skills
+baoyu-skills	jokersosmart/baoyu-skills	JimLiu/baoyu-skills
+Trail-Code	jokersosmart/Trail-Code	trailhq/Trail-Code

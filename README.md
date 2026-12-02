@@ -4,6 +4,16 @@
 
 ![總覽](images/slide-01.jpg)
 
+## 快速開始：一次下載全部
+
+不想一個一個點，直接在新專案貼這行，會把 37 個儲存庫全部抓下來（已存在的自動跳過，可以重複執行）：
+
+```bash
+mkdir -p claude-code-plugins && cd claude-code-plugins && for r in rea grill_me_skills superpowers ecc andrej-karpathy-skills skills-1 ponytail agency-agents ui-ux-pro-max-skill graphify gstack taste-skill caveman agent-skills-1 claude-mem impeccable Agent-Reach archify Understand-Anything hyperframes career-ops OpenMontage ppt-master headroom last30days-skill diagram-design humanizer marketingskills i-have-adhd BMAD-METHOD obsidian-skills agent-browser codebase-memory-mcp skills-2 agent-skills-2 baoyu-skills Trail-Code; do [ -d "$r" ] || git clone --depth 1 https://github.com/jokersosmart/$r.git; done
+```
+
+實測 37 個約 57 秒、3.8 GB。要抓原始上游、只挑幾個、或先預覽，見 [一次下載指令包](docs/clone-all.md)。
+
 ## 來源
 
 | 項目 | 內容 |
@@ -376,6 +386,17 @@ PDF 本身未收錄在本儲存庫（著作權屬 PressPlay），這裡只整理
 [@aistart_up](https://www.instagram.com/aistart_up/) 的短影音整理了 4 個 AI agent 工具，已逐一對回 GitHub 專案並 Fork：Graft（現名 trailhq/Trail-Code）、Agency Agents、Codebase Memory MCP、OpenMontage。完整整理與安裝指令見 **[docs/ai-agent-tools-4.md](docs/ai-agent-tools-4.md)**，結構化資料見 [`data/instagram-reel-ai-agent-tools.csv`](data/instagram-reel-ai-agent-tools.csv)。
 
 ---
+
+## 延伸文件
+
+| 文件 | 內容 |
+| --- | --- |
+| [Superpowers 與 Grilling 拆解](docs/superpowers-vs-grilling.md) | 兩包外掛的核心、機制與檔案級拆解，含流程鏈圖、決策樹圖、八軸對照與兩個動手實驗 |
+| [儲存庫總表](docs/repos-master-list.md) | 今天三份來源提到的 37 個儲存庫，去重後依星數排序，附跨來源重複分析 |
+| [Fork 確認清單](docs/fork-verification.md) | 37 個逐一比對 Fork 結果（37/37 已 Fork）與對應的 Fork 名稱 |
+| [一次下載指令包](docs/clone-all.md) | 一行指令、腳本用法、實測速度與大小 |
+| [30 條 Skill 安裝清單](docs/ai-skill-lazy-pack-30.md) | PDF 懶人包 30 條 Skill 的安裝 prompt |
+| [四個 AI Agent 工具](docs/ai-agent-tools-4.md) | Reel 提到的四個工具整理 |
 
 ## 授權
 

@@ -1,0 +1,13 @@
+flowchart TD
+    A["SessionStart hook<br/>注入 using-superpowers"] --> B["brainstorming<br/>HARD-GATE：設計未核准不准寫程式"]
+    B --> C["writing-plans<br/>寫成連新手都能照做的計畫"]
+    C --> D{"有 subagent 嗎"}
+    D -- 有 --> E["subagent-driven-development<br/>一個任務一個 subagent"]
+    D -- 沒有 --> F["executing-plans<br/>照計畫逐步執行"]
+    E --> G["test-driven-development<br/>紅燈 → 綠燈 → 重構"]
+    F --> G
+    G --> H["requesting / receiving code-review<br/>送出審查、接回意見"]
+    H --> I["verification-before-completion<br/>跑過才算完成"]
+    I --> J["finishing-a-development-branch<br/>合併、清理、收尾"]
+    G -.-> K["systematic-debugging<br/>卡住時才進"]
+    C -.-> L["using-git-worktrees<br/>隔離工作區"]

@@ -1,0 +1,22 @@
+flowchart LR
+    subgraph PRIM["原語：只做一件事"]
+        G["grilling<br/>沿決策樹一次走一個節點"]
+    end
+    subgraph DOOR["兩個入口"]
+        GM["grill-me<br/>只做訪談"]
+        GD["grill-with-docs<br/>訪談順便寫 ADR 與詞彙表"]
+    end
+    subgraph REUSE["其他技能也複用它"]
+        IA["improve-codebase-architecture"]
+        TR["triage"]
+    end
+    GM --> G
+    GD --> G
+    IA --> G
+    TR --> G
+    G --> Q1{"第 1 題<br/>這一步要解決什麼"}
+    Q1 -->|你回答後才長出下一題| Q2{"第 2 題<br/>依上一題的答案決定"}
+    Q2 --> Q3{"第 3 題<br/>程式碼查得到的就不問"}
+    Q3 --> END["共識確認<br/>才開始動手"]
+    G -.-> R1["附建議答案<br/>你只要確認或推翻"]
+    G -.-> R2["不設題數上限<br/>自然語言喊停"]
