@@ -259,11 +259,11 @@ Claude Code 的 `plugin.json` 可以接受技能路徑陣列，所以能精準�
 
 ### 步驟三：寫本體
 
-把下面這段存成 `~/.claude/skills/my-grill/SKILL.md`，改掉名稱就能用。
+把下面這段存成 `~/.claude/skills/coach/SKILL.md`，改掉名稱就能用。
 
 ```markdown
 ---
-name: my-grill
+name: coach
 description: 用一題一題的追問，把計畫或設計問到雙方理解一致。當使用者想壓力測試自己的想法，或說「幫我盤一下」「先問我」時使用。
 ---
 
@@ -280,8 +280,8 @@ description: 用一題一題的追問，把計畫或設計問到雙方理解一�
 
 ### 步驟四：放對位置
 
-- 個人用：`~/.claude/skills/my-grill/SKILL.md`，所有專案都能用。
-- 專案用：專案裡的 `.claude/skills/my-grill/SKILL.md`，跟程式碼一起版控。
+- 個人用：`~/.claude/skills/coach/SKILL.md`，所有專案都能用。
+- 專案用：專案裡的 `.claude/skills/coach/SKILL.md`，跟程式碼一起版控。
 - 要分享：包成 plugin，加 `plugin.json` 與 `marketplace.json`。
 
 ### 步驟五：驗收

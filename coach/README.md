@@ -1,4 +1,4 @@
-# my-grill：把想法問到能動手的程度
+# coach 盤問：把想法問到能動手的程度
 
 一個可以自己用、也可以整包複製給別人的追問技能。設計思路來自 Matt Pocock 的 `grilling`，規則重寫過，加了開場、摘要、決策紀錄與停損。
 
@@ -13,20 +13,20 @@
 ```bash
 # 1. 個人用，所有專案都能叫
 git clone https://github.com/jokersosmart/claude-code-top30-plugins.git /tmp/plugins
-cp -r /tmp/plugins/my-grill ~/.claude/skills/my-grill
+cp -r /tmp/plugins/coach ~/.claude/skills/coach
 
 # 2. 專案用，跟程式碼一起版控
-mkdir -p .claude/skills && cp -r /path/to/my-grill .claude/skills/my-grill
+mkdir -p .claude/skills && cp -r /path/to/coach .claude/skills/coach
 
 # 3. 想直接貼內容，把 SKILL.md 全文貼進對話，模型會照著做
 ```
 
-裝好後開新 session，輸入 `/my-grill`，或直接說「盤問我這個計畫」。
+裝好後開新 session，輸入 `/coach`，或直接說「盤問我這個計畫」。
 
 ## 怎麼用
 
 ```text
-/my-grill 我想做一個整理 IG 內容的小工具，但還不確定範圍
+/coach 我想做一個整理 IG 內容的小工具，但還不確定範圍
 ```
 
 模型會先給三行開場：已確認的事實、三個關鍵未知、建議的第一題。之後一次問一題，每題附建議答案。你回答、它追問，直到你確認共識，最後產出決策紀錄。
