@@ -1,0 +1,39 @@
+flowchart LR
+    subgraph ONRAMP["上匝道：先產生工作"]
+        T1["triage<br/>外部 bug 與需求"]
+        T2["diagnosing-bugs<br/>先做出紅燈迴圈"]
+        T3["wayfinder<br/>太霧的大工程"]
+    end
+
+    subgraph MAIN["主流程：想法到上線"]
+        G1["grill-with-docs<br/>有程式碼時從這裡開始"]
+        G2["grill-me<br/>沒有程式碼時用"]
+        P["prototype<br/>用拋棄式程式回答問題"]
+        S["to-spec<br/>把對話整理成規格"]
+        K["to-tickets<br/>切成可執行的工單"]
+        I["implement<br/>一張工單一個新 context"]
+        TD["tdd"]
+        CR["code-review"]
+    end
+
+    subgraph UNDER["底層詞彙"]
+        D["domain-modeling"]
+        C["codebase-design"]
+    end
+
+    H["improve-codebase-architecture<br/>找可以加深的地方"]
+
+    G2 --> S
+    G1 --> P
+    P --> S
+    G1 --> S
+    T1 --> S
+    T2 --> S
+    T3 --> S
+    S --> K
+    K --> I
+    I --> TD
+    I --> CR
+    H -->|產生新想法| G1
+    D -.->|支撐| G1
+    C -.->|支撐| TD
