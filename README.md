@@ -391,7 +391,7 @@ PDF 本身未收錄在本儲存庫（著作權屬 PressPlay），這裡只整理
 
 | 文件 | 內容 |
 | --- | --- |
-| [coach：自製盤問技能](coach/README.md) | 可自用也可分享的追問技能，六條規則、開場三行、決策紀錄、停損條件 |
+| [coach：盤問技能](https://github.com/jokersosmart/coach) | 可自用也可分享的追問技能，六條規則、開場三行、決策紀錄、停損條件 |
 | [Grilling 變體對照](docs/grilling-variants.md) | 九個變體的設計空間、五個設計賭注、五種情境的可遷移性檢查 |
 | [Grilling 深入拆解](docs/grilling-deep-dive.md) | 五條規則逐條拆、寫作手法反推、工作流位置圖、自製追問技能範本、限制與驗收清單 |
 | [Superpowers 與 Grilling 拆解](docs/superpowers-vs-grilling.md) | 兩包外掛的核心、機制與檔案級拆解，含流程鏈圖、決策樹圖、八軸對照與兩個動手實驗 |

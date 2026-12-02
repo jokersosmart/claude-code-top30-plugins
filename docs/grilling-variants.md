@@ -123,4 +123,4 @@
 - **狀態寫檔案**：對話會消失，檔案不會。
 - **完成條件要可觀察**：共識、前緣清空、別人照著做不用問，都比「聊得差不多了」精確。
 
-下一步就是照這個結論做一個自己的版本，見 [`coach/`](../coach/README.md)。
+下一步就是照這個結論做一個自己的版本，見 [jokersosmart/coach](https://github.com/jokersosmart/coach)。
