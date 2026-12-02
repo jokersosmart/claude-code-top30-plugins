@@ -365,6 +365,8 @@ npx skills add heygen-com/hyperframes
 | [vercel-labs/skills](https://github.com/vercel-labs/skills) | find-skills | [jokersosmart/skills-2](https://github.com/jokersosmart/skills-2) | 2026-12-02 |
 | [obra/superpowers](https://github.com/obra/superpowers) | 14 個專案流程 Skill（腦力激盪到程式碼審查） | [jokersosmart/superpowers](https://github.com/jokersosmart/superpowers) | 2026-06-18 |
 
+30 條的完整安裝清單（Skill 名稱、用途、複製即用的安裝指令）見 **[docs/ai-skill-lazy-pack-30.md](docs/ai-skill-lazy-pack-30.md)**，結構化資料見 [`data/pdf-lazy-pack-skills.csv`](data/pdf-lazy-pack-skills.csv)。
+
 PDF 本身未收錄在本儲存庫（著作權屬 PressPlay），這裡只整理它引用的開源專案；對照資料見 [`data/pdf-lazy-pack-repos.csv`](data/pdf-lazy-pack-repos.csv)。
 
 ---
