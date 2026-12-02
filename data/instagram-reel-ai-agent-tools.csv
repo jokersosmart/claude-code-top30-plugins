@@ -1,0 +1,5 @@
+no,name_in_video,repo,stars_2026_12_02,description_in_video,install,fork_repo,fork_created,note
+1,Graft,trailhq/Trail-Code,11573,把程式碼專案整理成一張地圖，改程式時馬上找得到該改哪裡；官方稱最多省 4 倍 token、快 3 倍,npm install -g @trailhq/trail-code && trail init,jokersosmart/Trail-Code,2026-12-02,Graft 已改名 Trail-Code
+2,Agency Agents,msitarzewski/agency-agents,172639,18 個部門、超過 230 位 AI 員工，挑一位派下去就好,git clone https://github.com/msitarzewski/agency-agents.git && cd agency-agents && ./scripts/install.sh --tool claude-code,jokersosmart/agency-agents,2026-07-03,
+3,Codebase Memory MCP,DeusData/codebase-memory-mcp,49484,幫 AI 助理記住整個專案的程式碼結構，改程式前先查會牽動到哪些地方,curl -fsSL https://raw.githubusercontent.com/DeusData/codebase-memory-mcp/main/install.sh | bash,jokersosmart/codebase-memory-mcp,2026-12-02,
+4,OpenMontage,OpenMontageInc/OpenMontage,84929,一整個影片製作團隊，丟主題進去，腳本、圖片、字幕到剪輯都幫你做,git clone https://github.com/OpenMontageInc/OpenMontage.git && cd OpenMontage && make setup,jokersosmart/OpenMontage,2026-12-02,也在 30 個外掛清單第 5 層

@@ -371,6 +371,12 @@ PDF 本身未收錄在本儲存庫（著作權屬 PressPlay），這裡只整理
 
 ---
 
+## 其他來源：GitHub 上爆紅的四個 AI Agent 工具（Reel）
+
+[@aistart_up](https://www.instagram.com/aistart_up/) 的短影音整理了 4 個 AI agent 工具，已逐一對回 GitHub 專案並 Fork：Graft（現名 trailhq/Trail-Code）、Agency Agents、Codebase Memory MCP、OpenMontage。完整整理與安裝指令見 **[docs/ai-agent-tools-4.md](docs/ai-agent-tools-4.md)**，結構化資料見 [`data/instagram-reel-ai-agent-tools.csv`](data/instagram-reel-ai-agent-tools.csv)。
+
+---
+
 ## 授權
 
 整理內容（表格、說明、腳本）以 CC BY 4.0 釋出；貼文原圖與原始文字之著作權屬 @jasonxtsai，此處僅作引用與備份，各外掛的程式碼與授權則屬其個別作者。
