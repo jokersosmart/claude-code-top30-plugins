@@ -26,6 +26,7 @@
 │   └── slide-01.jpg … slide-08.jpg
 ├── data/
 │   ├── plugins.csv                 # 30 筆外掛資料（Excel 可直接開）
+│   ├── forks.csv                   # 29 個外掛的上游與 Fork 對照
 │   ├── plugins.json                # 同資料的 JSON 版
 │   └── caption.txt                 # 貼文說明文字原文
 ├── source/
@@ -304,6 +305,46 @@ npx skills add heygen-com/hyperframes
 | `recommended_for_layer` | 該層作者推薦先裝者標 `yes` |
 | `github_repo` / `github_url` | 回查到的公開儲存庫 |
 | `stars_current` / `stars_checked_at` | 整理當日即時星數 |
+
+## 已 Fork 到 jokersosmart 的儲存庫
+
+29 個有公開儲存庫的外掛都已 Fork 到 [@jokersosmart](https://github.com/jokersosmart)（GSD 未找到公開儲存庫，僅有 npm 套件）。其中 13 個是先前就已存在的 Fork，16 個於 2026-12-02 建立；`skills-1`、`agent-skills-1`、`grill_me_skills` 是因為帳號內已有同名或先前 Fork 而產生的名稱。
+
+| 外掛 | 上游儲存庫 | 我的 Fork | Fork 建立日 |
+| --- | --- | --- | --- |
+| Superpowers | [obra/superpowers](https://github.com/obra/superpowers) | [jokersosmart/superpowers](https://github.com/jokersosmart/superpowers) | 2026-06-18 |
+| Matt Pocock Skills | [mattpocock/skills](https://github.com/mattpocock/skills) | [jokersosmart/grill_me_skills](https://github.com/jokersosmart/grill_me_skills) | 2026-07-23 |
+| ECC | [affaan-m/ECC](https://github.com/affaan-m/ECC) | [jokersosmart/ecc](https://github.com/jokersosmart/ecc) | 2026-11-05 |
+| Karpathy Skills | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | [jokersosmart/andrej-karpathy-skills](https://github.com/jokersosmart/andrej-karpathy-skills) | 2026-04-27 |
+| Ponytail | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | [jokersosmart/ponytail](https://github.com/jokersosmart/ponytail) | 2026-12-02 |
+| Agent Skills | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | [jokersosmart/agent-skills-1](https://github.com/jokersosmart/agent-skills-1) | 2026-12-02 |
+| REA | [morluto/rea](https://github.com/morluto/rea) | [jokersosmart/rea](https://github.com/jokersosmart/rea) | 2026-10-11 |
+| Graphify | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | [jokersosmart/graphify](https://github.com/jokersosmart/graphify) | 2026-04-10 |
+| Agent Reach | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | [jokersosmart/Agent-Reach](https://github.com/jokersosmart/Agent-Reach) | 2026-12-02 |
+| Understand Anything | [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | [jokersosmart/Understand-Anything](https://github.com/jokersosmart/Understand-Anything) | 2026-12-02 |
+| Career Ops | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | [jokersosmart/career-ops](https://github.com/jokersosmart/career-ops) | 2026-06-25 |
+| Last 30 Days | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | [jokersosmart/last30days-skill](https://github.com/jokersosmart/last30days-skill) | 2026-12-02 |
+| gstack | [garrytan/gstack](https://github.com/garrytan/gstack) | [jokersosmart/gstack](https://github.com/jokersosmart/gstack) | 2026-12-02 |
+| Caveman | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | [jokersosmart/caveman](https://github.com/jokersosmart/caveman) | 2026-12-02 |
+| Claude-Mem | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [jokersosmart/claude-mem](https://github.com/jokersosmart/claude-mem) | 2026-12-02 |
+| Headroom | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | [jokersosmart/headroom](https://github.com/jokersosmart/headroom) | 2026-12-02 |
+| BMAD Method | [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) | [jokersosmart/BMAD-METHOD](https://github.com/jokersosmart/BMAD-METHOD) | 2026-10-02 |
+| UI UX Pro Max | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | [jokersosmart/ui-ux-pro-max-skill](https://github.com/jokersosmart/ui-ux-pro-max-skill) | 2026-12-02 |
+| Taste | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | [jokersosmart/taste-skill](https://github.com/jokersosmart/taste-skill) | 2026-12-02 |
+| Archify | [tt-a1i/archify](https://github.com/tt-a1i/archify) | [jokersosmart/archify](https://github.com/jokersosmart/archify) | 2026-08-28 |
+| Impeccable | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | [jokersosmart/impeccable](https://github.com/jokersosmart/impeccable) | 2026-12-02 |
+| PPT Master | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | [jokersosmart/ppt-master](https://github.com/jokersosmart/ppt-master) | 2026-12-02 |
+| Diagram Design | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | [jokersosmart/diagram-design](https://github.com/jokersosmart/diagram-design) | 2026-08-19 |
+| Skills (Anthropic) | [anthropics/skills](https://github.com/anthropics/skills) | [jokersosmart/skills-1](https://github.com/jokersosmart/skills-1) | 2026-12-02 |
+| OpenMontage | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | [jokersosmart/OpenMontage](https://github.com/jokersosmart/OpenMontage) | 2026-12-02 |
+| HyperFrames | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | [jokersosmart/hyperframes](https://github.com/jokersosmart/hyperframes) | 2026-09-28 |
+| Humanizer | [blader/humanizer](https://github.com/blader/humanizer) | [jokersosmart/humanizer](https://github.com/jokersosmart/humanizer) | 2026-12-02 |
+| I Have ADHD | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | [jokersosmart/i-have-adhd](https://github.com/jokersosmart/i-have-adhd) | 2026-07-21 |
+| Marketing Skills | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | [jokersosmart/marketingskills](https://github.com/jokersosmart/marketingskills) | 2026-11-29 |
+
+完整對照（含 parent／source 欄位）見 [`data/forks.csv`](data/forks.csv)。
+
+---
 
 ## 授權
 
