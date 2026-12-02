@@ -26,6 +26,7 @@
 │   └── slide-01.jpg … slide-08.jpg
 ├── data/
 │   ├── plugins.csv                 # 30 筆外掛資料（Excel 可直接開）
+│   ├── pdf-lazy-pack-repos.csv     # PDF 懶人包引用的 11 個儲存庫與 Fork
 │   ├── forks.csv                   # 29 個外掛的上游與 Fork 對照
 │   ├── plugins.json                # 同資料的 JSON 版
 │   └── caption.txt                 # 貼文說明文字原文
@@ -343,6 +344,28 @@ npx skills add heygen-com/hyperframes
 | Marketing Skills | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | [jokersosmart/marketingskills](https://github.com/jokersosmart/marketingskills) | 2026-11-29 |
 
 完整對照（含 parent／source 欄位）見 [`data/forks.csv`](data/forks.csv)。
+
+---
+
+## 附錄：《AI 外掛懶人包》（PressPlay，2026 Q3）提到的 11 個儲存庫
+
+另一份來源是 PressPlay 整理的 PDF《AI 外掛懶人包 · 30 個裝了就有感的 AI Skill》（2026 Q3，共 17 頁、5 群）。它收錄 30 個 Skill 條目，但只出自 11 個 GitHub 儲存庫，全部已 Fork 到 [@jokersosmart](https://github.com/jokersosmart)：其中 6 個與上一份 Instagram 清單重疊、5 個是這份 PDF 獨有（2026-12-02 新 Fork）。
+
+| 儲存庫 | PDF 中對應的 Skill | 我的 Fork | Fork 建立日 |
+| --- | --- | --- | --- |
+| [anthropics/skills](https://github.com/anthropics/skills) | pdf、docx、xlsx、pptx、doc-coauthoring、internal-comms、frontend-design、canvas-design、brand-guidelines、theme-factory、web-artifacts-builder、skill-creator（官方整包 17 個） | [jokersosmart/skills-1](https://github.com/jokersosmart/skills-1) | 2026-12-02 |
+| [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | Obsidian 筆記：Markdown、Canvas 心智圖、Bases 資料庫 | [jokersosmart/obsidian-skills](https://github.com/jokersosmart/obsidian-skills) | 2026-12-02 |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | research、grilling（整包近 30 個） | [jokersosmart/grill_me_skills](https://github.com/jokersosmart/grill_me_skills) | 2026-07-23 |
+| [JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills) | baoyu-translate 寶玉精翻 | [jokersosmart/baoyu-skills](https://github.com/jokersosmart/baoyu-skills) | 2026-12-02 |
+| [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | agent-browser 讓 AI 真的開瀏覽器動手 | [jokersosmart/agent-browser](https://github.com/jokersosmart/agent-browser) | 2026-12-02 |
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | seo-audit、content-strategy、copywriting、ad-creative、marketing-psychology、lead-magnets | [jokersosmart/marketingskills](https://github.com/jokersosmart/marketingskills) | 2026-11-29 |
+| [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | web-design-guidelines 網頁介面體檢 | [jokersosmart/agent-skills-2](https://github.com/jokersosmart/agent-skills-2) | 2026-12-02 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | ui-ux-pro-max | [jokersosmart/ui-ux-pro-max-skill](https://github.com/jokersosmart/ui-ux-pro-max-skill) | 2026-12-02 |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | design-taste-frontend、high-end-visual-design | [jokersosmart/taste-skill](https://github.com/jokersosmart/taste-skill) | 2026-12-02 |
+| [vercel-labs/skills](https://github.com/vercel-labs/skills) | find-skills | [jokersosmart/skills-2](https://github.com/jokersosmart/skills-2) | 2026-12-02 |
+| [obra/superpowers](https://github.com/obra/superpowers) | 14 個專案流程 Skill（腦力激盪到程式碼審查） | [jokersosmart/superpowers](https://github.com/jokersosmart/superpowers) | 2026-06-18 |
+
+PDF 本身未收錄在本儲存庫（著作權屬 PressPlay），這裡只整理它引用的開源專案；對照資料見 [`data/pdf-lazy-pack-repos.csv`](data/pdf-lazy-pack-repos.csv)。
 
 ---
 
