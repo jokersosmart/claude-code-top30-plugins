@@ -95,6 +95,34 @@ Do not act on it until I confirm we have reached a shared understanding.
 
 沒有這條，一次一題會退化成隨機抽題。
 
+## 1.5 五條之外：散在整個 repo 的規則
+
+五條只寫在 `grilling` 的 SKILL.md 裡。真正的規則體系分散在十多個檔案，每個檔案負責一種情境。忽略這些，會以為 grilling 只是「一次問一題」那麼簡單。
+
+| 檔案 | 補上的規則 |
+| --- | --- |
+| `docs/productivity/grilling.md` | 決策樹的完整說明、單一真相來源、兩個前門的分工 |
+| `docs/engineering/grill-with-docs.md` | 詞彙即時寫入 `CONTEXT.md`、ADR 只寫少數幾條、詞彙表保持純詞彙 |
+| `skills/engineering/triage/SKILL.md` | 先驗證說法再訪談、把「目前已確認」寫進 needs-info、續談不重問已解決的題 |
+| `skills/engineering/wayfinder/SKILL.md` | 訪談是一種工單類型、先定目的地再廣度掃、代使用者回答即失格 |
+| `skills/engineering/improve-codebase-architecture/SKILL.md` | 選定候選後進訪談迴圈、邊聊邊更新領域模型 |
+| `skills/in-progress/batch-grill-me/SKILL.md` | 每輪問完「前緣」全部問題、事實派 subagent 查、前緣清空才算完成 |
+| `skills/in-progress/loop-me/SKILL.md` | 只產出 workflow 規格、完成標準是實作者不用再問 |
+| `.out-of-scope/question-limits.md` | 不設題數上限，用自然語言喊停 |
+| `.agents/invocation.md` | 使用者觸發的技能不能呼叫另一個使用者觸發的技能 |
+
+### 四個值得單獨記的細節
+
+**ADR 的寫入門檻。** `grill-with-docs` 的規則是三個條件同時成立才寫 ADR：難以復原、沒有背景會讓人意外、來自真正的取捨。文件明講多數 session 只會產出更精確的詞彙表，ADR 很少或沒有，這是預期的樣子。這條擋住了「什麼都寫成 ADR」的衝動。
+
+**triage 的先驗證後訪談。** 對外部回報的問題，先重現 bug 或跑 PR 的測試，確認說法成立，再開始訪談。順序反過來，你會花二十分鐘問清楚一個根本重現不出來的問題。
+
+**wayfinder 的廣度優先。** 訪談在 wayfinder 裡有兩種模式。第一種先定目的地，第二種廣度優先，一次掃整個空間找出可動的決策，不在任何一條分支上鑽深。同一套技巧，換一種遍歷順序，解決的問題就不一樣。
+
+**batch-grill-me 的分輪模式。** 這是 in-progress 的變體，做法完全不同：每輪把「前緣」問完。前緣是所有前置條件已解決的問題，一輪問一批，編號並附建議答案，等你答完再算下一輪前緣。事實類問題派 subagent 去查，不阻塞其他問題。完成條件是前緣清空。
+
+這個變體值得注意，因為它放寬了「一次一題」的鐵律。原版的理由是單題能讓後續問題依答案長出來，分輪版本保留這個依賴關係，只把同一層的問題合併。代價是每輪的認知負荷變高。
+
 ---
 
 ## 2. 為什麼寫得這麼短：從 `writing-great-skills` 反推
